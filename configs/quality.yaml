@@ -1,0 +1,31 @@
+# Documented include/exclude rubric. Every rule that fires is logged with a reason.
+min_abstract_words: 40
+max_abstract_words: 600
+min_title_words: 3
+min_year: 2022
+allowed_categories: [cs.CL, cs.IR, cs.LG, cs.AI, cs.SE, cs.HC]
+# Near-duplicate threshold on word-shingle Jaccard similarity of title+abstract
+near_dup_jaccard: 0.85
+# Relevance gate: paper must mention at least this many distinct topic terms
+min_topic_hits: 1
+topic_terms:
+  - retrieval-augmented
+  - retrieval augmented
+  - rag
+  - retrieval
+  - reranking
+  - re-ranking
+  - llm evaluation
+  - llm-as-a-judge
+  - hallucination
+  - faithfulness
+  - groundedness
+  - question answering
+  - copilot
+  - embedding
+  - evaluation benchmark
+# Papers matching these are excluded as off-topic noise
+exclude_terms:
+  - protein
+  - medical imaging
+  - autonomous driving

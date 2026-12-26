@@ -1,0 +1,21 @@
+[project]
+name = "researchscout"
+version = "0.1.0"
+description = "Research-to-product tech-transfer assistant: ingest, quality-filter, retrieve, rank and brief papers for Copilot-style RAG/LLM-eval topics."
+requires-python = ">=3.10"
+dependencies = [
+    "pyyaml>=6.0",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+retrieval = ["rank-bm25>=0.2.2", "sentence-transformers>=3.0", "numpy>=1.26"]
+app = ["fastapi>=0.110", "uvicorn>=0.29", "streamlit>=1.35"]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

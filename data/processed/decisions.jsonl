@@ -1,0 +1,500 @@
+{"paper_id": "2612.27116", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2612.26959", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'reranking']"}
+{"paper_id": "2612.26939", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.26861", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2612.26285", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'reranking', 'embedding']"}
+{"paper_id": "2612.25837", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.25729", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking', 'embedding']"}
+{"paper_id": "2612.25581", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2612.25566", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.25402", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 're-ranking']"}
+{"paper_id": "2612.25077", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2612.25066", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2612.25038", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.24877", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.25873", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.24087", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2612.23986", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.23682", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'faithfulness', 'groundedness']"}
+{"paper_id": "2612.23681", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2612.23653", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.22833", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.22775", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.22728", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2612.22542", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2612.22469", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'question answering', 'embedding']"}
+{"paper_id": "2612.22023", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.21865", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.21696", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.21374", "kept": true, "rule": "passed_all", "detail": "topic hits: ['rag', 'retrieval', 'llm-as-a-judge']"}
+{"paper_id": "2612.20907", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'llm-as-a-judge']"}
+{"paper_id": "2612.20834", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.20687", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2612.20534", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.20492", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.23074", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.20088", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2612.20008", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2612.19826", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2612.19806", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.18702", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2612.18476", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.18440", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2612.17775", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking', 'question answering']"}
+{"paper_id": "2612.17685", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2612.17664", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'embedding']"}
+{"paper_id": "2612.17109", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval augmented', 'retrieval']"}
+{"paper_id": "2612.16984", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.16751", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.16618", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'question answering']"}
+{"paper_id": "2612.16213", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2612.16054", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'faithfulness']"}
+{"paper_id": "2612.15364", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.15075", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'reranking', 'question answering']"}
+{"paper_id": "2612.14996", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2612.14920", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.14861", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'embedding']"}
+{"paper_id": "2612.14857", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.14742", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 're-ranking', 'llm-as-a-judge']"}
+{"paper_id": "2612.14597", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.14550", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.14537", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.14382", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'embedding']"}
+{"paper_id": "2612.14246", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.14245", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking', 'embedding']"}
+{"paper_id": "2612.14239", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.14150", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval augmented', 'rag', 'retrieval', 'hallucination', 'question answering']"}
+{"paper_id": "2612.14018", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2612.13986", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.13965", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.13150", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'reranking']"}
+{"paper_id": "2612.12984", "kept": true, "rule": "passed_all", "detail": "topic hits: ['rag', 'retrieval', 'reranking']"}
+{"paper_id": "2612.12952", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2612.12791", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.12639", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.12564", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.12392", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2612.12325", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.11688", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.11636", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2612.11532", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.11526", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.11099", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.10866", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking', 'embedding']"}
+{"paper_id": "2612.10703", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2612.10638", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.10481", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'question answering']"}
+{"paper_id": "2612.10478", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.10286", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2612.09926", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2612.09879", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'reranking']"}
+{"paper_id": "2612.09422", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.09315", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking', 'question answering']"}
+{"paper_id": "2612.09200", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.09093", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking', 'faithfulness']"}
+{"paper_id": "2612.09085", "kept": true, "rule": "passed_all", "detail": "topic hits: ['rag', 'retrieval']"}
+{"paper_id": "2612.08561", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2612.08550", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2612.08491", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2612.08475", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.08414", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.08384", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2612.07762", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking', 'embedding']"}
+{"paper_id": "2612.17483", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'embedding']"}
+{"paper_id": "2612.07423", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.07324", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.06892", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'reranking', 'question answering']"}
+{"paper_id": "2612.06553", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2612.06456", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'hallucination']"}
+{"paper_id": "2612.06141", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2612.06063", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2612.05509", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2612.05468", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'hallucination', 'copilot']"}
+{"paper_id": "2612.05414", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.05184", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2612.04884", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.04714", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2612.04517", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2612.04124", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2612.03679", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.03623", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.03596", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'embedding']"}
+{"paper_id": "2612.03476", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2612.03043", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge', 'embedding']"}
+{"paper_id": "2612.02878", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.02851", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'groundedness', 'question answering']"}
+{"paper_id": "2612.02850", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking', 'embedding']"}
+{"paper_id": "2612.02848", "kept": false, "rule": "exclude_term", "detail": "matched 'protein'"}
+{"paper_id": "2612.02668", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'hallucination']"}
+{"paper_id": "2612.02602", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2612.02208", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.02056", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2612.01982", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2612.01979", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'question answering']"}
+{"paper_id": "2612.01762", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2612.01614", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.01429", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2612.01339", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.01304", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.01288", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.01200", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.01132", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2612.01130", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.00868", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2612.00825", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2612.00801", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2612.00706", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2612.00480", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2612.00323", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.41395", "kept": true, "rule": "passed_all", "detail": "topic hits: ['rag', 'retrieval', 'embedding']"}
+{"paper_id": "2611.41367", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'reranking', 'llm-as-a-judge']"}
+{"paper_id": "2611.41302", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.41208", "kept": true, "rule": "passed_all", "detail": "topic hits: ['rag', 'retrieval', 'question answering']"}
+{"paper_id": "2611.41192", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.41116", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.41053", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.40954", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.40712", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.40702", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.40458", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.40413", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'reranking']"}
+{"paper_id": "2611.40299", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'question answering']"}
+{"paper_id": "2611.40294", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.39979", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2611.39967", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.39311", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2611.38872", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.38590", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2611.38479", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge', 'embedding']"}
+{"paper_id": "2611.38368", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.38355", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.38297", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'embedding']"}
+{"paper_id": "2611.38282", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.38190", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.37881", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.37839", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'question answering']"}
+{"paper_id": "2611.37828", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.37746", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.37705", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.37664", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.37484", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.37400", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'embedding']"}
+{"paper_id": "2611.37302", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.37191", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.37140", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'llm-as-a-judge']"}
+{"paper_id": "2611.36967", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.36774", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.36773", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.36630", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2611.36485", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'faithfulness']"}
+{"paper_id": "2611.36459", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.36349", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.36150", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.35803", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.35738", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.35666", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.35619", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2611.35508", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'reranking']"}
+{"paper_id": "2611.35302", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'reranking']"}
+{"paper_id": "2611.35264", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge', 'faithfulness']"}
+{"paper_id": "2611.35187", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.35121", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.35056", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'llm-as-a-judge', 'faithfulness']"}
+{"paper_id": "2611.34366", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking', 'embedding']"}
+{"paper_id": "2611.34188", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'embedding']"}
+{"paper_id": "2611.33890", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.33844", "kept": true, "rule": "passed_all", "detail": "topic hits: ['rag', 'reranking']"}
+{"paper_id": "2611.33789", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.33497", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.33065", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.32938", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.32917", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.32374", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'hallucination']"}
+{"paper_id": "2611.32266", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'llm-as-a-judge']"}
+{"paper_id": "2611.31736", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.31656", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval augmented', 'rag', 'retrieval', 'reranking']"}
+{"paper_id": "2611.31063", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.31055", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2611.31051", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.30588", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.30423", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 're-ranking', 'faithfulness']"}
+{"paper_id": "2611.30335", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.30334", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking', 'question answering']"}
+{"paper_id": "2611.30181", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.29988", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'reranking', 'hallucination']"}
+{"paper_id": "2611.29966", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.29829", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.29635", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2612.11788", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.29286", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.29155", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2612.08102", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.28995", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.28748", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.28379", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.28287", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.28233", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'reranking']"}
+{"paper_id": "2611.27835", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'embedding']"}
+{"paper_id": "2611.27799", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.27410", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.27349", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.35009", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.27317", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.27211", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.27084", "kept": true, "rule": "passed_all", "detail": "topic hits: ['rag', 'hallucination', 'embedding']"}
+{"paper_id": "2611.26874", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.26398", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'embedding']"}
+{"paper_id": "2611.26336", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2611.26077", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.25588", "kept": true, "rule": "passed_all", "detail": "topic hits: ['faithfulness']"}
+{"paper_id": "2611.25582", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.25247", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.25236", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 're-ranking']"}
+{"paper_id": "2611.25229", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2611.25151", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval augmented', 'retrieval']"}
+{"paper_id": "2611.25141", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.24294", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.24049", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.24039", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.24006", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 're-ranking']"}
+{"paper_id": "2611.23225", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.23005", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2611.22991", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.22766", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.22595", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.22575", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.22509", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking', 'embedding']"}
+{"paper_id": "2611.28096", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.22425", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2611.22392", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.22353", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'question answering', 'embedding']"}
+{"paper_id": "2611.22179", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.21891", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.21823", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2611.21535", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.20758", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2611.20448", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking', 'embedding']"}
+{"paper_id": "2611.20261", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'embedding']"}
+{"paper_id": "2611.20156", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.20045", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.19900", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.19862", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.19847", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.18513", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2611.18067", "kept": false, "rule": "min_title_words", "detail": "1 < 3"}
+{"paper_id": "2611.17931", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.17788", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.17161", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.16590", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.16488", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.16425", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.16366", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.16148", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.15809", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2611.15729", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'llm-as-a-judge', 'embedding']"}
+{"paper_id": "2611.15592", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking', 'embedding']"}
+{"paper_id": "2611.15538", "kept": true, "rule": "passed_all", "detail": "topic hits: ['rag', 'retrieval']"}
+{"paper_id": "2611.15530", "kept": false, "rule": "exclude_term", "detail": "matched 'medical imaging'"}
+{"paper_id": "2611.15467", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.14924", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.14480", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.14263", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.14050", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.13966", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.13960", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.13675", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.14581", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.13186", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.13127", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.12731", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2611.11960", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.11952", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'question answering']"}
+{"paper_id": "2611.11771", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.11480", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.11349", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.11279", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.11197", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.11113", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2611.11030", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.11010", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'question answering']"}
+{"paper_id": "2611.10894", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.10831", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.10657", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.10477", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.10405", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'reranking']"}
+{"paper_id": "2611.10335", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.10297", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.10277", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge', 'hallucination', 'faithfulness']"}
+{"paper_id": "2611.10238", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.10170", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking', 'question answering']"}
+{"paper_id": "2611.10156", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.09807", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.09791", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'embedding']"}
+{"paper_id": "2611.09658", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.09423", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.09414", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.09298", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.09232", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.09090", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.09061", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.09042", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.09040", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2611.08935", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.08718", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.08566", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.08325", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2611.08306", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking', 'embedding']"}
+{"paper_id": "2611.08231", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination', 'faithfulness']"}
+{"paper_id": "2611.08054", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.08014", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.07928", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.07859", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.07757", "kept": false, "rule": "exclude_term", "detail": "matched 'protein'"}
+{"paper_id": "2611.07631", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2611.07393", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.07238", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.07123", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.06715", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.06498", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'embedding']"}
+{"paper_id": "2611.06481", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.06170", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.05900", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.05596", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'reranking']"}
+{"paper_id": "2611.05319", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2611.05193", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'embedding']"}
+{"paper_id": "2611.04949", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.04720", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.04697", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2611.04625", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2611.04343", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2611.04264", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.05427", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.03982", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.03927", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.03525", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.03412", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.03179", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.02981", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2611.02883", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2611.02810", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.02766", "kept": true, "rule": "passed_all", "detail": "topic hits: ['rag', 'hallucination', 'question answering']"}
+{"paper_id": "2611.02692", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.02587", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'hallucination']"}
+{"paper_id": "2611.03747", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.02550", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.02408", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.02387", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.02286", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.02271", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.02258", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination', 'question answering']"}
+{"paper_id": "2611.01910", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.03725", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering', 'embedding']"}
+{"paper_id": "2612.11751", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking', 'embedding']"}
+{"paper_id": "2611.01461", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2611.01409", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.01129", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking', 'embedding']"}
+{"paper_id": "2611.00926", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.00871", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2611.00643", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2611.00505", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.00491", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.00450", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2611.00447", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2611.00344", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2611.00171", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2610.41396", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2610.41390", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.41368", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2610.41335", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.41172", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2610.40454", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'reranking']"}
+{"paper_id": "2610.40409", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'embedding']"}
+{"paper_id": "2610.40314", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'faithfulness']"}
+{"paper_id": "2610.40742", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.39671", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.39518", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2610.39264", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2610.39231", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.39230", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'hallucination']"}
+{"paper_id": "2610.38683", "kept": true, "rule": "passed_all", "detail": "topic hits: ['rag', 'retrieval', 'reranking']"}
+{"paper_id": "2610.38573", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2610.38378", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2610.38366", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2610.38314", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2610.38120", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.38090", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2610.38076", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2610.37962", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.37826", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2611.12918", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2610.37481", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge', 'embedding']"}
+{"paper_id": "2610.37358", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'reranking', 'faithfulness']"}
+{"paper_id": "2610.37323", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2610.37231", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2610.37229", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge', 'hallucination']"}
+{"paper_id": "2610.37080", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2610.36991", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.36764", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval']"}
+{"paper_id": "2610.36561", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.36557", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.36444", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.36433", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.36335", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'hallucination', 'faithfulness']"}
+{"paper_id": "2610.36191", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2610.36114", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2610.35868", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'embedding']"}
+{"paper_id": "2610.35840", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2610.35698", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2610.35654", "kept": true, "rule": "passed_all", "detail": "topic hits: ['reranking']"}
+{"paper_id": "2610.35635", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'embedding']"}
+{"paper_id": "2610.35606", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.35542", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'question answering']"}
+{"paper_id": "2610.35412", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.35391", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.35240", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.35142", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.35094", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.35089", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2610.35056", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'hallucination', 'faithfulness']"}
+{"paper_id": "2610.34875", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2610.34872", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.34866", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.34829", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.34816", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'reranking']"}
+{"paper_id": "2610.34728", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2610.34683", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.34673", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2610.34585", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'llm evaluation', 'llm-as-a-judge']"}
+{"paper_id": "2610.34503", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.37701", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'reranking', 'question answering']"}
+{"paper_id": "2610.34294", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2610.33931", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.33849", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.33776", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.33732", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'embedding']"}
+{"paper_id": "2610.37697", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'embedding']"}
+{"paper_id": "2610.33608", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination', 'faithfulness']"}
+{"paper_id": "2610.33511", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'question answering']"}
+{"paper_id": "2610.33509", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2610.33442", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2610.33355", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2610.33277", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.32435", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.32318", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2610.32235", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2610.32212", "kept": true, "rule": "passed_all", "detail": "topic hits: ['hallucination']"}
+{"paper_id": "2610.32122", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'embedding']"}
+{"paper_id": "2610.31880", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval']"}
+{"paper_id": "2610.31863", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2610.31606", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'reranking', 'question answering']"}
+{"paper_id": "2610.31467", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'faithfulness']"}
+{"paper_id": "2610.31172", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2610.31062", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2610.31019", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'embedding']"}
+{"paper_id": "2610.31011", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval', 'reranking']"}
+{"paper_id": "2610.30970", "kept": false, "rule": "off_topic", "detail": "0 topic hits < 1"}
+{"paper_id": "2610.30882", "kept": true, "rule": "passed_all", "detail": "topic hits: ['llm-as-a-judge']"}
+{"paper_id": "2610.30755", "kept": true, "rule": "passed_all", "detail": "topic hits: ['rag', 'retrieval', 'reranking']"}
+{"paper_id": "2610.30728", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval']"}
+{"paper_id": "2610.30710", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'rag', 'retrieval', 'faithfulness']"}
+{"paper_id": "2610.30705", "kept": true, "rule": "passed_all", "detail": "topic hits: ['retrieval-augmented', 'retrieval', 'embedding']"}

@@ -1,0 +1,15 @@
+# Product-style information needs for LLM/RAG evaluation and retrieval in Copilot-style products.
+# Edit freely: more queries = more reliable evaluation. 10-15 is a good range.
+queries:
+  - {id: q01, area: rag-eval,   text: "measuring faithfulness and groundedness of RAG answers to retrieved context"}
+  - {id: q02, area: rag-eval,   text: "detecting hallucinations in LLM answers produced from retrieved documents"}
+  - {id: q03, area: llm-eval,   text: "reliability and bias of LLM-as-a-judge for evaluating generated answers"}
+  - {id: q04, area: retrieval,  text: "reranking models to improve passage retrieval quality in RAG pipelines"}
+  - {id: q05, area: retrieval,  text: "document chunking and segmentation strategies for retrieval-augmented generation"}
+  - {id: q06, area: enterprise, text: "benchmarks for question answering over enterprise or private document collections"}
+  - {id: q07, area: retrieval,  text: "query rewriting and expansion for conversational search assistants"}
+  - {id: q08, area: retrieval,  text: "hybrid sparse and dense retrieval combining BM25 with embeddings"}
+  - {id: q09, area: trust,      text: "generating citations and attributions for claims in LLM answers"}
+  - {id: q10, area: llm-eval,   text: "evaluating multi-turn conversational assistants and copilots"}
+  - {id: q11, area: efficiency, text: "efficient small embedding models with low latency and cost for retrieval"}
+  - {id: q12, area: robustness, text: "robustness of RAG systems to noisy, irrelevant or conflicting retrieved passages"}
