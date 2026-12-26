@@ -6,3 +6,6 @@ __pycache__/
 .claude/
 .DS_Store
 data/raw/cache/
+data/processed/emb_cache/
+*.egg-info/
+data/labels/*.backup.csv
